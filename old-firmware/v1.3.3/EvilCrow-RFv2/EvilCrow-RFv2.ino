@@ -7,7 +7,6 @@
 #include "esp_task_wdt.h"
 #define DEST_FS_USES_SD
 #include <ESP32-targz.h>
-#include <SPIFFSEditor.h>
 #include <EEPROM.h>
 #include "SPIFFS.h"
 #include "SPI.h"
